@@ -6,6 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="ddc986a4-b8cf-47f4-9efd-9c8784d13cb7" name="Changes" comment="MCP-4.28">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/node_modules/.package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/node_modules/.package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/config/projects.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/config/projects.json" afterDir="false" />
     </list>
     <list id="cd1912d6-f1a0-4584-915a-e45feea38c51" name="No Changes" comment="" />
@@ -31,7 +33,6 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="INCOMING_COMMITS_CHECK_STRATEGY" value="FETCH" />
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
         <entry key="$PROJECT_DIR$" value="mcp-4" />
@@ -59,8 +60,8 @@
   </component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Kp2340/mcp&quot;,
-    &quot;accountId&quot;: &quot;62b14136-9d4b-4a5a-8324-0f59be3ac9e4&quot;
+    &quot;url&quot;: &quot;https://github.com/Kp2340/MCP.git&quot;,
+    &quot;accountId&quot;: &quot;eef3aafb-976d-4d69-99c6-fe6ef63ae1f2&quot;
   }
 }</component>
   <component name="KubernetesApiPersistence">{}</component>
@@ -163,7 +164,6 @@
     <attachedChunks>
       <set>
         <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.31033.145" />
-        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.31033.145" />
       </set>
     </attachedChunks>
   </component>

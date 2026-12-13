@@ -1,6 +1,6 @@
 {
   "zeveal-backend": {
-    "root": "/home/kushpatel/projects/zeveal-backend",
+    "root": "C:/Users/kushp/liferay-workspace/zeveal-backend-6/zeveal-backend",
     "type": "liferay-backend",
     "buildCommand": "gradlew build",
     "branchPrefix": "ZB",
@@ -10,7 +10,7 @@
   },
   "zeveal-frontend": {
     "owner": "kush",
-    "root": "/home/kushpatel/projects/zeveal-ui",
+    "root": "C:/Users/kushp/liferay-workspace/zeveal-ui-3/zeveal-ui",
     "type": "react-vite",
     "buildCommand": "npm run build",
     "branchPrefix": "ZF",
@@ -36,7 +36,7 @@
   },
   "whatsapp-backend": {
     "owner": "kush",
-    "root": "/home/kushpatel/Spring/Whatsapp-Backend-main",
+    "root": "C:/Users/kushp/IdeaProjects/Decorom Whatsapp",
     "type": "spring-boot",
     "buildCommand": "mvn clean install",
     "branchPrefix": "WB",
@@ -46,7 +46,7 @@
   },
   "whatsapp-frontend": {
     "owner": "kush",
-    "root": "/home/kushpatel/Spring/Whatsapp-UI-main",
+    "root": "C:/Users/kushp/IdeaProjects/Decorom Whatsapp UI",
     "type": "react-vite",
     "buildCommand": "npm run build",
     "branchPrefix": "WF",
@@ -62,7 +62,7 @@
   },
   "mcp": {
     "owner": "kush",
-    "root": "/home/kushpatel/projects/mcp",
+    "root": "C:/Users/kushp/IdeaProjects/MCP",
     "type": "nodejs",
     "buildCommand": "",
     "branchPrefix": "M",
